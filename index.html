@@ -2,17 +2,139 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的图片网站</title>
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="传统建筑与历史影像展示网站"
+  >
+
+  <title>古建影像｜传统建筑档案</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>我的图片网站</h1>
-  <p></p>
+  <!-- 顶部导航栏 -->
+  <header class="site-header">
+    <a class="logo" href="#">古建影像</a>
 
-  <img src="images/1.jpg" alt="图片1">
-  <img src="images/2.jpg" alt="图片2">
-  <img src="images/3.jpg" alt="图片3">
+    <nav class="navigation">
+      <a href="#home">首页</a>
+      <a href="#gallery">建筑影像</a>
+      <a href="#about">关于项目</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首页大标题区域 -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-label">ARCHITECTURE ARCHIVE</p>
+
+        <h1>
+          记录传统建筑
+          <span>留住时间的痕迹</span>
+        </h1>
+
+        <p class="hero-description">
+          通过历史图纸与建筑影像，
+          探索传统建筑的结构、文化与美学。
+        </p>
+
+        <a class="hero-button" href="#gallery">
+          浏览建筑影像
+        </a>
+      </div>
+    </section>
+
+    <!-- 图片展示区域 -->
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading">
+        <p class="section-label">SELECTED WORKS</p>
+        <h2>建筑影像</h2>
+        <p>
+          从历史图纸到建筑实景，
+          每一张图片都记录着建筑与时间的关系。
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="image-card">
+          <div class="image-wrapper">
+            <img
+              src="images/1.jpg"
+              alt="传统建筑历史图纸"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="card-content">
+            <p class="card-number">01</p>
+            <h3>历史建筑图纸</h3>
+            <p>传统建筑正立面设计与结构记录。</p>
+          </div>
+        </article>
+
+        <article class="image-card">
+          <div class="image-wrapper">
+            <img
+              src="images/2.jpg"
+              alt="传统建筑实景"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="card-content">
+            <p class="card-number">02</p>
+            <h3>建筑空间</h3>
+            <p>传统建筑在现代城市环境中的真实影像。</p>
+          </div>
+        </article>
+
+        <article class="image-card">
+          <div class="image-wrapper">
+            <img
+              src="images/3.jpg"
+              alt="传统建筑细节"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="card-content">
+            <p class="card-number">03</p>
+            <h3>建筑细节</h3>
+            <p>观察屋顶、门窗与结构中的传统工艺。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 关于区域 -->
+    <section class="about-section" id="about">
+      <div class="about-number">03</div>
+
+      <div class="about-content">
+        <p class="section-label">ABOUT THE PROJECT</p>
+        <h2>关于这个项目</h2>
+
+        <p>
+          这个网站用于整理和展示传统建筑相关的历史图片、
+          建筑图纸和实景照片。希望通过数字化展示，
+          让更多人了解传统建筑的文化价值。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <p>古建影像 · 传统建筑档案</p>
+    <p>© 2026 All Rights Reserved</p>
+  </footer>
 </body>
 </html>
