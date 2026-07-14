@@ -10,7 +10,7 @@
 
   <meta
     name="description"
-    content="传统建筑与历史影像展示网站"
+    content="传统建筑历史图纸与影像展示网站"
   >
 
   <title>古建影像｜传统建筑档案</title>
@@ -19,9 +19,14 @@
 </head>
 
 <body>
+  <!-- 页面滚动进度条 -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
   <!-- 顶部导航栏 -->
   <header class="site-header">
-    <a class="logo" href="#">古建影像</a>
+    <a class="logo" href="#home">
+      古建影像
+    </a>
 
     <nav class="navigation">
       <a href="#home">首页</a>
@@ -31,10 +36,14 @@
   </header>
 
   <main>
-    <!-- 首页大标题区域 -->
+    <!-- 首页视觉区域 -->
     <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
       <div class="hero-content">
-        <p class="hero-label">ARCHITECTURE ARCHIVE</p>
+        <p class="hero-label">
+          ARCHITECTURE ARCHIVE
+        </p>
 
         <h1>
           记录传统建筑
@@ -42,90 +51,199 @@
         </h1>
 
         <p class="hero-description">
-          通过历史图纸与建筑影像，
-          探索传统建筑的结构、文化与美学。
+          通过历史图纸、建筑影像与空间细节，
+          探索传统建筑的结构、文化与美学价值。
         </p>
 
-        <a class="hero-button" href="#gallery">
-          浏览建筑影像
-        </a>
+        <div class="hero-actions">
+          <a class="primary-button" href="#gallery">
+            浏览建筑影像
+          </a>
+
+          <a class="text-button" href="#about">
+            了解项目
+          </a>
+        </div>
       </div>
+
+      <a class="scroll-hint" href="#gallery">
+        <span>向下探索</span>
+        <span class="scroll-line"></span>
+      </a>
     </section>
 
     <!-- 图片展示区域 -->
     <section class="gallery-section" id="gallery">
-      <div class="section-heading">
-        <p class="section-label">SELECTED WORKS</p>
-        <h2>建筑影像</h2>
+      <div class="section-heading reveal">
+        <p class="section-label">
+          SELECTED ARCHIVES
+        </p>
+
+        <h2>建筑影像档案</h2>
+
         <p>
-          从历史图纸到建筑实景，
-          每一张图片都记录着建筑与时间的关系。
+          点击任意图片，可以进入沉浸式大图浏览模式，
+          查看建筑图纸与影像的完整细节。
         </p>
       </div>
 
       <div class="gallery-grid">
-        <article class="image-card">
-          <div class="image-wrapper">
-            <img
-              src="images/1.jpg"
-              alt="传统建筑历史图纸"
-              loading="lazy"
-            >
-          </div>
+        <!-- 图片一 -->
+        <article class="image-card reveal">
+          <button
+            class="image-button"
+            type="button"
+            data-image="images/1.jpg"
+            data-title="历史建筑图纸"
+            data-description="传统建筑正立面图纸与结构记录"
+            aria-label="查看历史建筑图纸完整图片"
+          >
+            <div class="image-wrapper">
+              <img
+                src="images/1.jpg"
+                alt="传统建筑历史图纸"
+                loading="lazy"
+              >
+
+              <div class="image-hover">
+                <span class="view-icon">＋</span>
+                <span>查看完整图片</span>
+              </div>
+            </div>
+          </button>
 
           <div class="card-content">
-            <p class="card-number">01</p>
+            <div class="card-topline">
+              <p class="card-number">01</p>
+              <p class="card-type">DRAWING</p>
+            </div>
+
             <h3>历史建筑图纸</h3>
-            <p>传统建筑正立面设计与结构记录。</p>
+
+            <p>
+              传统建筑正立面设计、屋顶结构与比例关系记录。
+            </p>
           </div>
         </article>
 
-        <article class="image-card">
-          <div class="image-wrapper">
-            <img
-              src="images/2.jpg"
-              alt="传统建筑实景"
-              loading="lazy"
-            >
-          </div>
+        <!-- 图片二 -->
+        <article class="image-card reveal">
+          <button
+            class="image-button"
+            type="button"
+            data-image="images/2.jpg"
+            data-title="建筑空间"
+            data-description="传统建筑在城市环境中的真实影像"
+            aria-label="查看建筑空间完整图片"
+          >
+            <div class="image-wrapper">
+              <img
+                src="images/2.jpg"
+                alt="传统建筑空间实景"
+                loading="lazy"
+              >
+
+              <div class="image-hover">
+                <span class="view-icon">＋</span>
+                <span>查看完整图片</span>
+              </div>
+            </div>
+          </button>
 
           <div class="card-content">
-            <p class="card-number">02</p>
+            <div class="card-topline">
+              <p class="card-number">02</p>
+              <p class="card-type">SPACE</p>
+            </div>
+
             <h3>建筑空间</h3>
-            <p>传统建筑在现代城市环境中的真实影像。</p>
+
+            <p>
+              观察传统建筑与街道、城市和生活之间的关系。
+            </p>
           </div>
         </article>
 
-        <article class="image-card">
-          <div class="image-wrapper">
-            <img
-              src="images/3.jpg"
-              alt="传统建筑细节"
-              loading="lazy"
-            >
-          </div>
+        <!-- 图片三 -->
+        <article class="image-card reveal">
+          <button
+            class="image-button"
+            type="button"
+            data-image="images/3.jpg"
+            data-title="建筑细节"
+            data-description="传统屋顶、门窗与建造工艺细节"
+            aria-label="查看建筑细节完整图片"
+          >
+            <div class="image-wrapper">
+              <img
+                src="images/3.jpg"
+                alt="传统建筑细节"
+                loading="lazy"
+              >
+
+              <div class="image-hover">
+                <span class="view-icon">＋</span>
+                <span>查看完整图片</span>
+              </div>
+            </div>
+          </button>
 
           <div class="card-content">
-            <p class="card-number">03</p>
+            <div class="card-topline">
+              <p class="card-number">03</p>
+              <p class="card-type">DETAIL</p>
+            </div>
+
             <h3>建筑细节</h3>
-            <p>观察屋顶、门窗与结构中的传统工艺。</p>
+
+            <p>
+              从屋顶、门窗与结构中观察传统建造工艺。
+            </p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- 数据展示区域 -->
+    <section class="statistics-section">
+      <div class="stat-item reveal">
+        <strong>03</strong>
+        <span>建筑影像</span>
+      </div>
+
+      <div class="stat-item reveal">
+        <strong>01</strong>
+        <span>数字档案项目</span>
+      </div>
+
+      <div class="stat-item reveal">
+        <strong>∞</strong>
+        <span>持续更新</span>
       </div>
     </section>
 
     <!-- 关于区域 -->
     <section class="about-section" id="about">
-      <div class="about-number">03</div>
+      <div class="about-visual reveal">
+        <span class="about-number">ARCHIVE</span>
+      </div>
 
-      <div class="about-content">
-        <p class="section-label">ABOUT THE PROJECT</p>
-        <h2>关于这个项目</h2>
+      <div class="about-content reveal">
+        <p class="section-label">
+          ABOUT THE PROJECT
+        </p>
+
+        <h2>让建筑记忆被看见</h2>
 
         <p>
-          这个网站用于整理和展示传统建筑相关的历史图片、
-          建筑图纸和实景照片。希望通过数字化展示，
-          让更多人了解传统建筑的文化价值。
+          这个项目用于整理和展示传统建筑相关的历史图纸、
+          实景照片与空间记录。通过数字化展示，
+          让建筑资料能够被更加清晰、持久地保存和传播。
+        </p>
+
+        <p>
+          未来可以继续加入建筑名称、建造年代、所在地、
+          历史背景和详细故事，让网站逐渐成为完整的建筑档案。
         </p>
       </div>
     </section>
@@ -133,8 +251,94 @@
 
   <!-- 页脚 -->
   <footer class="site-footer">
-    <p>古建影像 · 传统建筑档案</p>
+    <div>
+      <p class="footer-logo">古建影像</p>
+      <p>传统建筑数字档案</p>
+    </div>
+
     <p>© 2026 All Rights Reserved</p>
   </footer>
+
+  <!-- 返回顶部按钮 -->
+  <button
+    class="back-to-top"
+    id="backToTop"
+    type="button"
+    aria-label="返回页面顶部"
+  >
+    ↑
+  </button>
+
+  <!-- 全屏图片浏览器 -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    aria-hidden="true"
+  >
+    <div class="lightbox-backdrop"></div>
+
+    <div
+      class="lightbox-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-label="图片预览"
+    >
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        type="button"
+        aria-label="关闭图片"
+      >
+        ×
+      </button>
+
+      <button
+        class="lightbox-arrow lightbox-prev"
+        id="lightboxPrev"
+        type="button"
+        aria-label="查看上一张图片"
+      >
+        ‹
+      </button>
+
+      <div class="lightbox-image-area">
+        <img
+          id="lightboxImage"
+          src=""
+          alt=""
+        >
+      </div>
+
+      <button
+        class="lightbox-arrow lightbox-next"
+        id="lightboxNext"
+        type="button"
+        aria-label="查看下一张图片"
+      >
+        ›
+      </button>
+
+      <div class="lightbox-caption">
+        <div>
+          <p
+            class="lightbox-counter"
+            id="lightboxCounter"
+          >
+            01 / 03
+          </p>
+
+          <h3 id="lightboxTitle"></h3>
+
+          <p id="lightboxDescription"></p>
+        </div>
+
+        <p class="lightbox-tip">
+          使用键盘方向键切换 · ESC 关闭
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
